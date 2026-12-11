@@ -1,0 +1,118 @@
+.ct-intro {
+    padding: 110px 5vw 80px;
+}
+
+.ct-intro h1 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(64px, 9vw, 140px);
+    line-height: .9;
+    color: var(--navy);
+}
+
+.ct-intro h1 span {
+    color: var(--gold);
+}
+
+.ct-lead {
+    font-family: var(--serif);
+    font-size: 22px;
+    line-height: 1.6;
+    max-width: 560px;
+    margin-top: 26px;
+}
+
+.ct-wrap {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 6vw;
+    padding: 20px 5vw 120px;
+}
+
+
+
+.ct-form form {
+    display: grid;
+    gap: 28px;
+}
+
+.ct-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.ct-form label {
+    display: block;
+}
+
+.ct-form label small {
+    display: block;
+    color: var(--gold);
+}
+
+.ct-form input,
+.ct-form select,
+.ct-form textarea {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid rgba(22, 38, 61, .4);
+    padding: 10px 0;
+    font: inherit;
+    font-size: 17px;
+    color: var(--ink);
+    border-radius: 0;
+    outline: none;
+    resize: vertical;
+    transition: border-color .3s;
+}
+
+.ct-form input:focus,
+.ct-form select:focus,
+.ct-form textarea:focus {
+    border-bottom-color: var(--gold);
+}
+
+.ct-form .btn {
+    justify-self: start;
+}
+
+.ct-thanks p {
+    font-family: var(--serif);
+    font-size: 22px;
+    margin-top: 14px;
+}
+
+
+
+.ct-info {
+    display: grid;
+    gap: 40px;
+    align-content: start;
+}
+
+.ct-info>div {
+    border-top: 1px solid var(--gold);
+    padding-top: 18px;
+}
+
+.ct-info small {
+    color: var(--gold);
+}
+
+.ct-info p {
+    font-family: var(--serif);
+    font-size: 22px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+    .ct-wrap {
+        grid-template-columns: 1fr;
+    }
+    .ct-row {
+        grid-template-columns: 1fr;
+    }
+}
